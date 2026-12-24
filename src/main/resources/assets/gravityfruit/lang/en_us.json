@@ -1,0 +1,14 @@
+{
+  "item.gravityfruit.gravity_fruit": "Gravity Fruit",
+  "entity.gravityfruit.meteor": "Gravity Meteor",
+  "entity.gravityfruit.gravity_field": "Gravity Field",
+  "entity.gravityfruit.black_hole": "Gravity Black Hole",
+  "key.gravityfruit.z": "Ability Z - Gravity Pull",
+  "key.gravityfruit.x": "Ability X - Gravity Push",
+  "key.gravityfruit.c": "Ability C - Meteor (Hold)",
+  "key.gravityfruit.v": "Ability V - Gravity Field",
+  "key.gravityfruit.f": "Ability F - Black Hole",
+  "category.gravityfruit.abilities": "Gravity Fruit Abilities",
+  "message.gravityfruit.acquired": "You have awakened the Gravity Fruit!",
+  "message.gravityfruit.already_owned": "You already possess the Gravity Fruit!"
+}

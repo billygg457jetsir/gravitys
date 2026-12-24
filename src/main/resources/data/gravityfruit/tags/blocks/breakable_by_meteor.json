@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:dirt",
+    "minecraft:grass_block",
+    "minecraft:stone",
+    "minecraft:cobblestone",
+    "minecraft:sand",
+    "minecraft:gravel",
+    "minecraft:netherrack",
+    "minecraft:deepslate"
+  ]
+}

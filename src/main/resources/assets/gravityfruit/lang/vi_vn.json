@@ -1,0 +1,14 @@
+{
+  "item.gravityfruit.gravity_fruit": "Tr\u00e1i \u00c1c Qu\u1ef7 Tr\u1ecdng L\u1ef1c",
+  "entity.gravityfruit.meteor": "Thi\u00ean Th\u1ea1ch Tr\u1ecdng L\u1ef1c",
+  "entity.gravityfruit.gravity_field": "Tr\u01b0\u1eddng Tr\u1ecdng L\u1ef1c",
+  "entity.gravityfruit.black_hole": "H\u1ed1 \u0110en Tr\u1ecdng L\u1ef1c",
+  "key.gravityfruit.z": "K\u1ef9 n\u0103ng Z - H\u00fat Tr\u1ecdng L\u1ef1c",
+  "key.gravityfruit.x": "K\u1ef9 n\u0103ng X - \u0110\u1ea9y Tr\u1ecdng L\u1ef1c",
+  "key.gravityfruit.c": "K\u1ef9 n\u0103ng C - Thi\u00ean Th\u1ea1ch (Gi\u1eef ph\u00edm)",
+  "key.gravityfruit.v": "K\u1ef9 n\u0103ng V - Tr\u01b0\u1eddng Tr\u1ecdng L\u1ef1c",
+  "key.gravityfruit.f": "K\u1ef9 n\u0103ng F - H\u1ed1 \u0110en",
+  "category.gravityfruit.abilities": "K\u1ef9 n\u0103ng Tr\u00e1i Tr\u1ecdng L\u1ef1c",
+  "message.gravityfruit.acquired": "B\u1ea1n \u0111\u00e3 s\u1edf h\u1eefu Gravity Fruit!",
+  "message.gravityfruit.already_owned": "B\u1ea1n \u0111\u00e3 s\u1edf h\u1eefu Gravity Fruit r\u1ed3i!"
+}
